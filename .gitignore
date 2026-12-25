@@ -1,0 +1,24 @@
+# Keep inputs and generated files local. Review notebook outputs before committing.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/requirements.txt
+!/requirements-win-py311.lock
+!/environment.yml
+!/notebooks/
+/notebooks/*
+!/notebooks/01_data_and_eda.ipynb
+!/notebooks/02_default_models.ipynb
+!/notebooks/03_credit_loss.ipynb
+!/notebooks/04_macro_stress.ipynb
+!/notebooks/05_tail_risk.ipynb
+!/notebooks/06_revalidation.ipynb
+!/notebooks/07_portfolio.ipynb
+!/docs/
+/docs/*
+!/docs/METHODS.md
+!/docs/DATA_RIGHTS.md
+!/docs/REPRODUCIBILITY.md
+!/docs/input-hashes.csv
+!/docs/portfolio.png
